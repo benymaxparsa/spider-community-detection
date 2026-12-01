@@ -36,6 +36,11 @@ def test_does_not_change_the_input_graph():
     assert sorted(G.edges()) == before
 
 
+def test_mixed_node_labels():
+    G = nx.relabel_nodes(two_cliques(), lambda u: f"n{u}" if u % 2 else u)  # ints and strings
+    assert set(spider(G, seed=0)) == set(G)
+
+
 def test_string_node_labels():
     G = nx.relabel_nodes(two_cliques(), lambda u: f"n{u:02d}")
     part = spider(G, seed=0)

@@ -42,14 +42,17 @@ def data_dir() -> Path:
 
 
 def load(name: str, root=None) -> Tuple[nx.Graph, Dict[int, int]]:
-    """Load a dataset. Returns (graph, ground truth {node: label})."""
+    """Load a dataset. Returns (graph, ground truth {node: label}).
+
+    root is the folder that contains the dataset folders (default: data_dir()).
+    """
     if name not in DATASETS:
         raise KeyError(f"unknown dataset {name!r}; choose from {', '.join(DATASETS)}")
     if name == "karate":
         G = nx.karate_club_graph()
         return G, {u: int(G.nodes[u]["club"] == "Mr. Hi") for u in G}
 
-    folder = Path(root) if root else data_dir() / name
+    folder = Path(root or data_dir()) / name
     if not (folder / "edges.tsv").exists():
         raise FileNotFoundError(f"{folder / 'edges.tsv'} not found; set SPIDER_DATA to the data folder")
 

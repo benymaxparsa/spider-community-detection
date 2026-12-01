@@ -64,6 +64,7 @@ print(evaluate(G, communities, truth))    # NMI, ARI, F1, modularity, conductanc
 ```
 
 Spider accepts any undirected NetworkX graph with hashable node labels. It does not change the input graph.
+Install with `-e` (editable): the dataset loader finds `data/` from the source folder. For other locations, set `SPIDER_DATA` to the data folder.
 For a full example, run `python examples/quickstart.py --plot`.
 
 ## Reproduce the paper
@@ -109,6 +110,7 @@ The script output has the full table with modularity and conductance.
 
 <p align="center">
   <img src="docs/figures/f1_comparison.png" width="720" alt="Bar chart of pairwise F1 for Spider and the five baselines on the nine datasets">
+  <br><sub>Figure from the paper (CC BY 4.0).</sub>
 </p>
 
 ## Metrics
@@ -125,7 +127,7 @@ The script output has the full table with modularity and conductance.
 | `gdm`, `wgdm` | Geodesic Distance Modularity of one community, and its size-weighted average |
 
 The tests compare NMI and ARI with scikit-learn and modularity with NetworkX.
-GDM is prior work of the Harutyunyan lab. This repository only implements it for the evaluation.
+GDM comes from earlier work of Bakhtar and Harutyunyan. The weighted average wGDM comes from Kamalipour and Harutyunyan, IEEE SNAMS 2025.
 
 ## Repository layout
 

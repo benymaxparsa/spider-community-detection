@@ -83,7 +83,7 @@ class SpiderCommunityDetection:
             k = len(nbrs)
             local_cc = 0.0
             if k >= 2:
-                links = sum(1 for v in nbrs for w in nbrs if v < w and w in self._adj[v])
+                links = sum(len(self._adj[v] & nbrs) for v in nbrs) // 2  # no label order needed
                 local_cc = links / (k * (k - 1) / 2)
             self._seed_score[u] = (w_deg * self._deg[u] / max_deg
                                    + w_tri * triangles[u] / max_tri
