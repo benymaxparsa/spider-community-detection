@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below and this repository."
+title: "Spider community detection"
+type: software
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/benymaxparsa/spider-community-detection"
+authors:
+  - family-names: Kamalipour
+    given-names: Parsa
+    affiliation: Concordia University
+  - family-names: Harutyunyan
+    given-names: Hovhannes A.
+    affiliation: Concordia University
+keywords:
+  - community detection
+  - graph clustering
+  - modularity
+  - network analysis
+preferred-citation:
+  type: article
+  title: "Spider Community Detection: Seeded Geodesic Expansion with Modularity-Guided Refinement and Greedy Merge Matching"
+  authors:
+    - family-names: Harutyunyan
+      given-names: Hovhannes A.
+    - family-names: Kamalipour
+      given-names: Parsa
+  journal: Computers
+  volume: 15
+  issue: 2
+  start: 83
+  year: 2026
+  doi: 10.3390/computers15020083
+  url: "https://doi.org/10.3390/computers15020083"

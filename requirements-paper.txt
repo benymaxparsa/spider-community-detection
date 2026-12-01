@@ -1,0 +1,12 @@
+# Library versions of the paper experiments (Python 3.13).
+# With these versions, all 54 rows of the comparison table match the paper.
+# Spider gives the same results with newer versions; Leiden and Infomap do not.
+networkx==3.6.1
+numpy==2.4.0
+scipy==1.16.3
+python-louvain==0.16
+igraph==1.0.0
+leidenalg==0.11.0
+infomap==2.8.0
+matplotlib
+pytest
