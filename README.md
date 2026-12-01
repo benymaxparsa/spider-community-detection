@@ -2,7 +2,7 @@
 
 [![Paper](https://img.shields.io/badge/paper-Computers%2015(2)%3A83-0a7bbd)](https://doi.org/10.3390/computers15020083)
 [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fcomputers15020083-blue)](https://doi.org/10.3390/computers15020083)
-![Python](https://img.shields.io/badge/python-3.9%2B-3776ab)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 Spider finds communities in an undirected graph.
@@ -172,4 +172,5 @@ Hovhannes A. Harutyunyan supervised the work at Concordia University, Montréal.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+The code is under the MIT license. See [LICENSE](LICENSE).
+The MIT license does not apply to the datasets in `data/`. Each dataset keeps the license of its source. See [data/README.md](data/README.md).

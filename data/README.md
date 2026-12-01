@@ -41,4 +41,13 @@ A different order can give a different partition that is equally valid.
 The files keep the node order and the neighbor order of the paper experiments.
 Thus `spider_cd.datasets.load()` gives the same graph that the paper used.
 
-If you use a dataset, cite its source.
+## Licenses
+
+The MIT license of this repository applies to the code only. Each dataset keeps the terms of its source:
+
+- `high-school`: SocioPatterns, Creative Commons BY-NC-SA 3.0 (attribution, no commercial use, share-alike).
+- `primary-school`: SocioPatterns. Read the terms at <http://www.sociopatterns.org/datasets/>.
+- `polblogs`, `citeseer`, `cora`, `wikischools`: the terms of NetSet and of the original authors.
+- `dblp`, `amazon`: the terms of the SNAP collection.
+
+We include the files only for research and to reproduce the paper. If you use a dataset, cite its source.
