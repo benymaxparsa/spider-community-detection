@@ -2,6 +2,7 @@
 
 [![Paper](https://img.shields.io/badge/paper-Computers%2015(2)%3A83-0a7bbd)](https://doi.org/10.3390/computers15020083)
 [![DOI](https://img.shields.io/badge/DOI-10.3390%2Fcomputers15020083-blue)](https://doi.org/10.3390/computers15020083)
+[![Zenodo](https://zenodo.org/badge/DOI/10.5281/zenodo.24724732.svg)](https://doi.org/10.5281/zenodo.24724732)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776ab)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -150,7 +151,7 @@ The tests do a check of determinism, input safety, edge cases (empty graph, isol
 
 ## Cite
 
-If you use Spider, please cite the paper. GitHub also shows a "Cite this repository" button from [`CITATION.cff`](CITATION.cff).
+If you use Spider, please cite the paper. To cite the code itself, use the Zenodo DOI [10.5281/zenodo.24724732](https://doi.org/10.5281/zenodo.24724732). GitHub also shows a "Cite this repository" button from [`CITATION.cff`](CITATION.cff).
 
 ```bibtex
 @article{harutyunyan2026spider,
